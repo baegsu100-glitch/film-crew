@@ -16,6 +16,7 @@ AI로 영상을 만들 때 작가, 감독, 미술, 편집자의 일을 나눠 �
 | [특수효과·3D](skills/film-crew/roles/vfx.md) | 효과 나누기, 프리비즈, 합성 방법 고르기 |
 | [소리](skills/film-crew/roles/sound.md) | 대사, 환경음, 효과음, 음량 |
 | [작사](skills/film-crew/roles/lyricist.md) | 한국어 가사, 훅, 박자 자리 |
+| [뮤직비디오](skills/film-crew/roles/music-video.md) | 노래의 지도, 유형, 박자에 맞춘 샷과 조립 |
 | [편집](skills/film-crew/roles/editor.md) | 컷, 자막, 세로 파생본, 실사 정리 |
 | [검수](skills/film-crew/roles/reviewer.md) | 사건, 인물, 이음, 소리 확인 |
 | [진단](skills/film-crew/roles/diagnostician.md) | 실패 원인을 찾고 고칠 것 하나 정하기 |

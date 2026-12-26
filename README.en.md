@@ -1,6 +1,6 @@
 # Film Crew
 
-One agent skill that splits AI video production into the jobs of a film crew: producer, writer, director, production designer, prompt writer, VFX, sound, lyricist, editor, reviewer, diagnostician and publisher.
+One agent skill that splits AI video production into the jobs of a film crew: producer, writer, director, production designer, prompt writer, VFX, sound, lyricist, music video director, editor, reviewer, diagnostician and publisher.
 
 The skill documents are written in Korean. Agents that read Korean can use them while working in another language.
 

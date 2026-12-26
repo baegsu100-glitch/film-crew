@@ -59,4 +59,6 @@ Image 3 defines the empty room: window on the left, low table in the center.
 - 빈 곳은 물체처럼 쓰면 물체가 된다. 「손 모양 구멍」보다 「구멍 너머로 하늘이 보이고, 돌이 그 가장자리를 두른다」고 쓴다. [관측]
 - 길이가 중요한 소품은 사람 몸에 견줘 적고 크기가 보이는 시트를 만든다.
 
+참조를 고쳐도 얼굴이 유지되지 않으면 [인물 학습](../references/character-training.md)을 검토한다.
+
 이미지 모델별 메모는 [이미지 모델 노트](../references/image-models.md)에 있다.

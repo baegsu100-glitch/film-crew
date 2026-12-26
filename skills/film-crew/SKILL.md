@@ -1,6 +1,6 @@
 ---
 name: film-crew
-description: AI 생성 영상과 실사 편집을 작가·감독·미술·지시문·특수효과·소리·편집·검수·발행 역할로 나눠 처음부터 끝까지 만든다. 쇼츠·단편·뮤직비디오·광고의 기획, 시나리오, 대사, 샷 리스트, 구도, 카메라, 캐릭터 시트, 시작 스틸, 영상 모델 프롬프트, 컷 이음, 편집, 결과 검수, 실패 원인 진단을 요청받을 때 쓴다. Use for AI video production - story, directing, shot design, character sheets, video prompts, editing, continuity review and failure diagnosis.
+description: AI 생성 영상과 실사 편집을 작가·감독·미술·지시문·특수효과·뮤직비디오·소리·편집·검수·발행 역할로 나눠 처음부터 끝까지 만든다. 쇼츠·단편·뮤직비디오·광고의 기획, 시나리오, 대사, 샷 리스트, 구도, 카메라, 캐릭터 시트, 시작 스틸, 영상 모델 프롬프트, 컷 이음, 편집, 결과 검수, 실패 원인 진단을 요청받을 때 쓴다. Use for AI video production - story, directing, shot design, character sheets, video prompts, editing, continuity review and failure diagnosis.
 license: MIT
 ---
 
@@ -21,10 +21,13 @@ license: MIT
 | 폭발, 방어막, 연기, 3D 프리비즈 | [특수효과·3D](roles/vfx.md) |
 | 대사 음성, 효과음, 배경 음악 | [소리](roles/sound.md) |
 | 노래 가사, 뮤직비디오용 곡 | [작사](roles/lyricist.md) |
+| 노래에 맞춘 영상 | [뮤직비디오](roles/music-video.md) |
 | 컷 편집, 자막, 세로 파생본, 실사 정리 | [편집](roles/editor.md) |
 | 이 결과 써도 되나 | [검수](roles/reviewer.md) |
 | 왜 이렇게 나왔나, 어떻게 고치나 | [진단](roles/diagnostician.md) |
 | 제목, 설명, 업로드 준비 | [발행](roles/publisher.md) |
+
+필요할 때만 더 연다. [여러 샷을 한 번에 만들기](references/multishot.md), [인물 학습](references/character-training.md).
 
 이미 앞 단계 결과가 있으면 다시 만들지 않는다. 읽고, 비어 있는 칸만 채운다.
 
